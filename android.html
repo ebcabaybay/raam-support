@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raam for Android</title>
-<meta name="description" content="Live, in-place translation of any app on your Android phone. Join the beta on Google Play.">
+<meta name="description" content="Live, in-place translation of any app on your Android phone. Download Raam on Google Play.">
 <meta property="og:title" content="Raam for Android">
-<meta property="og:description" content="Live, in-place translation of any app on your Android phone. Join the beta on Google Play.">
+<meta property="og:description" content="Live, in-place translation of any app on your Android phone. Download Raam on Google Play.">
 <meta property="og:image" content="https://ebcabaybay.github.io/raam-support/media/android/feature-graphic.jpg">
 <link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
 </head>
@@ -15,8 +15,8 @@
 <section class="hero">
 <h1>Raam for Android</h1>
 <p class="lead">The same little blob floats over your Android apps and reads them in your language, with the same free 10 minutes a day and Raam Unlimited when you want more.</p>
-<div class="cta">
-<a class="button android" href="#beta">Join the Android beta</a>
+<div class="cta" id="beta">
+<a class="button android" href="https://play.google.com/store/apps/details?id=com.beneventur.raam">Get it on Google Play</a>
 </div>
 </section>
 
@@ -50,23 +50,6 @@ document.querySelectorAll(".shots .shot").forEach(button => {
 shotDialog.addEventListener("click", () => shotDialog.close());
 shotDialog.addEventListener("close", () => shotPreview.removeAttribute("src"));
 </script>
-
-<section class="beta" id="beta">
-<h2>Beta testing</h2>
-<p>Use Raam on the apps you actually read, and tell us what he gets wrong at <a href="mailto:raam.support@icloud.com">raam.support@icloud.com</a>.</p>
-<div class="beta-single">
-<div class="card">
-<h3>Android, via Google Play</h3>
-<ol>
-<li>Join the <a href="https://groups.google.com/g/raam-testers">raam-testers Google Group</a> with the Google account you use on your phone.</li>
-<li>Open <a href="https://play.google.com/apps/testing/com.beneventur.raam">the testing page</a> and tap <em>Become a tester</em>.</li>
-<li>Install <a href="https://play.google.com/store/apps/details?id=com.beneventur.raam">Raam from Google Play</a>. It can take a few minutes to show up.</li>
-</ol>
-<p class="fine">Please stay in the beta for at least 14 days: Google needs that before Raam can go public. Raam Unlimited is free while you test: Google Play shows a test card and never charges you.</p>
-<a class="button android" href="https://groups.google.com/g/raam-testers">Join the Android beta</a>
-</div>
-</div>
-</section>
 
 <nav><a href="./">Home</a><a href="iphone.html">iPhone</a><a href="android.html">Android</a><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
 </main></body>
